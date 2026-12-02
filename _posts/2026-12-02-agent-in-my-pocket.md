@@ -8,7 +8,7 @@ categories: projects
 permalink: /blog/2026/agent-in-my-pocket/
 # No thumbnail: the blog list lays it out with Bootstrap classes the v1 theme no longer styles,
 # so it renders full width. og_image below still sets the link-preview picture.
-og_image: /assets/img/blog/agent-in-my-pocket/desktop-dark.jpg
+og_image: /assets/img/blog/agent-in-my-pocket/banner.jpg
 related_posts: false
 ---
 
