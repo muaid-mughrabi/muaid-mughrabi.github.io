@@ -81,7 +81,7 @@ The code is on [GitHub](https://github.com/muaid-mughrabi/dockstation) under a n
 
 ### Cite this post
 
-Mughrabi, M. (2026). *Is That an Agent in Your Pocket?* [https://doi.org/10.5281/zenodo.24761584](https://doi.org/10.5281/zenodo.24761584)
+Mughrabi, M. (2026). *Is That an Agent in Your Pocket?* [https://doi.org/10.5281/zenodo.24761583](https://doi.org/10.5281/zenodo.24761583)
 
 ```bibtex
 @misc{mughrabi2026agent,
@@ -89,7 +89,7 @@ Mughrabi, M. (2026). *Is That an Agent in Your Pocket?* [https://doi.org/10.5281
   title        = {Is That an Agent in Your Pocket?},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.24761584},
+  doi          = {10.5281/zenodo.24761583},
   url          = {https://muaid-mughrabi.github.io/blog/2026/agent-in-my-pocket/},
   note         = {Blog post}
 }
