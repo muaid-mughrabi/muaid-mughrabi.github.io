@@ -9,8 +9,6 @@ permalink: /blog/2026/agent-in-my-pocket/
 thumbnail: assets/img/blog/agent-in-my-pocket/desktop-dark.jpg
 og_image: /assets/img/blog/agent-in-my-pocket/desktop-dark.jpg
 related_posts: false
-# Not live yet: set to true (or delete this line) once the proofreading is done.
-published: false
 ---
 
 *I turned my phone into a Linux PC that runs a full desktop and Claude Code. It needs no root, and I built it together with an AI agent. The computer I always carry can now do real work.*
@@ -77,20 +75,3 @@ The installation is agent-friendly. [The repo](https://github.com/muaid-mughrabi
 The code is on [GitHub](https://github.com/muaid-mughrabi/dockstation) under a non-commercial license. I still take the laptop sometimes. But the compute was in my pocket all along, and more and more, the laptop stays home.
 
 **P.S. No cable needed.** Dockstation can now cast the Linux desktop to a TV over Wi-Fi. Long-press the Dockstation icon, tap **Cast to TV**, and the desktop plays on a Chromecast at 1920×1080 and 30 frames per second, with sound, only about 90 milliseconds behind the phone. That's close enough to real time to work in, and the phone becomes the touchpad and keyboard. Nothing is installed on the TV. The agent took Google's open-source Open Screen sender, patched it to stream a live desktop, and runs it inside Linux on the phone, where it talks to the mirroring receiver every Chromecast already has. Casting doesn't use the phone's USB-C video output at all.
-
----
-
-### Cite this post
-
-DOI: *assigned on Zenodo after publication*
-
-```bibtex
-@misc{mughrabi2026agent,
-  author       = {Mughrabi, Muaid},
-  title        = {Is That an Agent in Your Pocket?},
-  year         = {2026},
-  howpublished = {\url{https://muaid-mughrabi.github.io/blog/2026/agent-in-my-pocket/}},
-  doi          = {10.5281/zenodo.XXXXXXX},
-  note         = {Blog post}
-}
-```

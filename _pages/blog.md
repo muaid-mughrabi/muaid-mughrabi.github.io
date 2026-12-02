@@ -2,7 +2,7 @@
 layout: default
 permalink: /blog/
 title: blog
-nav: false # turn on when the first post is published
+nav: true
 nav_order: 1
 # Pagination is off: al_folio_core 1.0.15 does not ship the pagination.liquid include this page needs.
 # Turn it back on once there are enough posts and the gem provides it.

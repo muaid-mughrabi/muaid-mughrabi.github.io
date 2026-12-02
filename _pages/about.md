@@ -19,7 +19,7 @@ announcements:
   enabled: false
 
 latest_posts:
-  enabled: false # turn on when the first post is published
+  enabled: true
   scrollable: false
   limit: 3
 ---
