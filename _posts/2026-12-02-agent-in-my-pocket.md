@@ -76,3 +76,21 @@ The installation is agent-friendly. [The repo](https://github.com/muaid-mughrabi
 The code is on [GitHub](https://github.com/muaid-mughrabi/dockstation) under a non-commercial license. I still take the laptop sometimes. But the compute was in my pocket all along, and more and more, the laptop stays home.
 
 **P.S. No cable needed.** Dockstation can now cast the Linux desktop to a TV over Wi-Fi. Long-press the Dockstation icon, tap **Cast to TV**, and the desktop plays on a Chromecast at 1920×1080 and 30 frames per second, with sound, only about 90 milliseconds behind the phone. That's close enough to real time to work in, and the phone becomes the touchpad and keyboard. Nothing is installed on the TV. The agent took Google's open-source Open Screen sender, patched it to stream a live desktop, and runs it inside Linux on the phone, where it talks to the mirroring receiver every Chromecast already has. Casting doesn't use the phone's USB-C video output at all.
+
+---
+
+### Cite this post
+
+Mughrabi, M. (2026). *Is That an Agent in Your Pocket?* [https://doi.org/10.5281/zenodo.24761584](https://doi.org/10.5281/zenodo.24761584)
+
+```bibtex
+@misc{mughrabi2026agent,
+  author       = {Mughrabi, Muaid},
+  title        = {Is That an Agent in Your Pocket?},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24761584},
+  url          = {https://muaid-mughrabi.github.io/blog/2026/agent-in-my-pocket/},
+  note         = {Blog post}
+}
+```
