@@ -6,7 +6,8 @@ description: I turned my phone into a Linux PC that runs a full desktop and Clau
 tags: android linux agents side-project
 categories: projects
 permalink: /blog/2026/agent-in-my-pocket/
-thumbnail: assets/img/blog/agent-in-my-pocket/desktop-dark.jpg
+# No thumbnail: the blog list lays it out with Bootstrap classes the v1 theme no longer styles,
+# so it renders full width. og_image below still sets the link-preview picture.
 og_image: /assets/img/blog/agent-in-my-pocket/desktop-dark.jpg
 related_posts: false
 ---
