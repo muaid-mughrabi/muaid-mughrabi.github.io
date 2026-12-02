@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://muaid-mughrabi.github.io/sitemap.xml
