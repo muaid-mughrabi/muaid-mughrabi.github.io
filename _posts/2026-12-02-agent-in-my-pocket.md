@@ -14,11 +14,6 @@ related_posts: false
 
 *I turned my phone into a Linux PC that runs a full desktop and Claude Code. It needs no root, and I built it together with an AI agent. The computer I always carry can now do real work.*
 
-<video controls playsinline preload="metadata" poster="{{ '/assets/img/blog/agent-in-my-pocket/video-poster.jpg' | relative_url }}" style="display:block;margin:1.5rem auto;max-width:340px;width:100%;border-radius:12px">
-  <source src="{{ '/assets/video/dockstation-demo.mp4' | relative_url }}" type="video/mp4">
-</video>
-<div class="caption">The 40-second version.</div>
-
 {% include figure.liquid loading="eager" path="assets/img/blog/agent-in-my-pocket/desktop-dark.jpg" alt="The phone's Linux desktop in dark theme at 2560×1440: Brave on the Dockstation GitHub page, a terminal with fastfetch showing the Adreno 740 GPU, and the file manager" class="img-fluid rounded z-depth-1" zoomable=true %}
 <div class="caption">The phone's Linux desktop on a 2560×1440 monitor: Brave, a terminal showing the phone's hardware, and the file manager.</div>
 
